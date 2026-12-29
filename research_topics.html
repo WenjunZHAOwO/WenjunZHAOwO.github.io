@@ -25,109 +25,130 @@
 <p><br />
 </p>
 <h1>Research Overview</h1>
-<p>Biological systems are often observed as collections of probability distributions that vary across space, time, or condition. I develop geometric and statistical methods to model such distributional data and recover latent structure and dynamical mechanisms. My work connects optimal transport, structure learning, and mechanistic modeling, with applications in single-cell and spatial transcriptomics as well as biological shape analysis. My research program builds a unified geometric framework for learning structure and dynamics from distributional biological data.
+<p>My research develops mathematical and computational methods for learning structure and dynamics from distribution-valued data. Biological experiments often observe heterogeneous populations rather than individual trajectories, raising fundamental questions about what can be inferred from these observations and what additional information is needed. I combine optimal transport, stochastic dynamical systems, and statistical inference to study these questions, with applications in single-cell and spatial transcriptomics and biological shape analysis. I also develop general methods for modeling and simulating covariate-dependent probability distributions.
+</p>
+<p><a href="publications.html" target=&ldquo;blank&rdquo;>Full list of publications and preprints</a>, with colored tags indicating relevant research areas.
 </p>
 <h2>Working with students</h2>
-<p>I work primarily on computational and data-driven problems in applied mathematics and computational biology. I typically do not supervise projects in pure mathematics without a computational or statistical component.
+<p>I supervise computational and data-driven projects in applied mathematics and computational biology. I generally do not supervise pure mathematics projects without a computational or statistical component.
 </p>
-<p>Students interested in working with me are encouraged to engage with a specific idea from my research. Example papers from working with students:
+<p>If you are interested in working with me, please identify a topic or paper on this page that interests you, explain what you would like to explore, and briefly describe your relevant mathematical and programming background. You do not need a fully developed research proposal, but a specific connection to my work helps us assess whether there is a good fit.
+</p>
+<p>Examples of research with students include:
 </p>
 <ol>
 <li><p>S Chang, W Zhao, Y Ma, B Sandstede, and R Singh.<br />
-<b>Cell type-specific gene regulatory network inference from single cell transcriptomics with ctOTVelo</b>
-<a href="https://www.biorxiv.org/content/10.64898/2026.03.11.711174v1" target=&ldquo;blank&rdquo;>(preprint)</a>(Poster at RECOMB 2026)
+<b>Cell Type-Specific Gene Regulatory Network Inference from Single Cell Transcriptomics with ctOTVelo</b>
+<a href="https://www.biorxiv.org/content/10.64898/2026.03.11.711174v1" target=&ldquo;blank&rdquo;>(preprint)</a><br />
+<i>Poster at RECOMB (2026)</i>
 </p>
 </li>
 <li><p>S Magana, W Zhao, and K Dao Duc.<br />
-<b>Learning Continuous Morphological Trajectories with Latent Principal Curves</b>
+<b>Learning Continuous Morphological Trajectories via Latent Principal Curves</b>
 <a href="https://www.biorxiv.org/content/10.64898/2026.03.16.712066v1" target=&ldquo;blank&rdquo;>(preprint)</a><br />
-<i>Learning Meaningful Representations of Life (LMRL) Workshop at ICLR (2026)</i>.
+<i>Learning Meaningful Representations of Life (LMRL) Workshop at ICLR (2026)</i>
 </p>
 </li>
 </ol>
-<p>Students who reach out with a concrete question or direction connected to my work are especially encouraged.
+<h2>Identifiability and inference of cellular dynamics</h2>
+<p>How much can population snapshots reveal about the dynamics of individual cells? I study stochastic dynamical systems when individual trajectories are unavailable and sampling times may be unknown. My work examines when dynamical parameters are identifiable from distributional observations and how biological information can constrain otherwise ambiguous inference problems. Applications include recovering cyclic dynamics and inferring candidate gene regulatory relationships from single-cell gene expression data.
 </p>
-<h2>Causal inference in single-cell and spatial transcriptomics</h2>
-<p>Gene regulatory network inference is a challenging problem in computational biology. In single-cell RNA-seq and spatial transcriptomics, gene expression is observed as distributions of cellular states that vary across time or spatial location. The goal is to recover latent dynamical and causal relationships among genes from such distributional data, often without explicit time-series measurements. My work develops geometric and mechanistic approaches that model these evolving distributions and infer regulatory dynamics consistent with observed invariant or spatial structure.
-</p>
-<h3>References</h3>
+<h3>Selected work</h3>
 <ol>
-<li><p>W Zhao, E Fertig, G Stein-O'Brien<br />
+<li><p>W Zhao, E Fertig, and G Stein-O'Brien.<br />
 <b>CycleGRN: Inferring Gene Regulatory Networks from Cyclic Flow Dynamics in Single-Cell RNA-seq</b>
-<a href="https://www.biorxiv.org/cgi/content/short/2025.11.12.688126v1" target=&ldquo;blank&rdquo;>(preprint)</a><br />
+<a href="https://www.biorxiv.org/content/10.1101/2025.11.12.688126v2" target=&ldquo;blank&rdquo;>(preprint)</a><br />
 <i>RECOMB (2026)</i>
 </p>
 </li>
-<li><p>W Zhao, A Plaza-Rodriguez, P Luanpaisanon, EX Wang, L Gyllingberg, R Singh, E Fertig, G Stein-O'Brien<br />
-<b>Inferring the regulation dynamics of oscillatory networks from scRNA-seq data</b> <a href="http://dx.doi.org/10.1101/2025.11.08.687360" target=&ldquo;blank&rdquo;>(preprint)</a><br />
+<li><p>W Zhao, A Plaza-Rodriguez, P Luanpaisanon, EX Wang, L Gyllingberg, R Singh, E Fertig, and G Stein-O'Brien.<br />
+<b>Inferring the Regulation Dynamics of Oscillatory Networks from scRNA-seq Data</b>
+<a href="https://doi.org/10.1101/2025.11.08.687360" target=&ldquo;blank&rdquo;>(preprint)</a><br />
+<i>Accepted, Women in Mathematical Computational Biology workshop proceedings (Springer, 2027)</i>
 </p>
 </li>
-<li><p>W Zhao, E Larschan, B Sandstede, and R Singh. <br />
-<b>Optimal Transport Reveals Dynamic Gene Regulatory Networks via Gene Velocity Estimation</b>  <a href="https://www.biorxiv.org/content/10.1101/2024.09.12.612590v1" target=&ldquo;blank&rdquo;>(preprint)</a><a href="https://doi.org/10.1371/journal.pcbi.1012476" target=&ldquo;blank&rdquo;>(publication)</a> <br />
-<i>PLOS Computational Biology (2025)</i> 
+<li><p>W Zhao, E Larschan, B Sandstede, and R Singh.<br />
+<b>Optimal Transport Reveals Dynamic Gene Regulatory Networks via Gene Velocity Estimation</b>
+<a href="https://www.biorxiv.org/content/10.1101/2024.09.12.612590v1" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.1371/journal.pcbi.1012476" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>PLOS Computational Biology (2025)</i>
 </p>
 </li>
 </ol>
-<h2>Shape analysis</h2>
-<p>Recent advances in technology have enabled high throughput imaging data of biological shapes, ranging from contour curves of cancer cell shapes, to 3D protein structures measured from Cryo-EM. Given complex imaging data, the goal is to extract crucial information from those shapes and model their variation across different spatial/temporal scales. Computational tools have been developed for applications including cell shape contours in 2D and images in 3D, ribosome shapes, and beyond. These methods provide statistical tools for comparing and testing structural differences in geometric biological data represented as distributions.
+<h2>Spatial tissue organization and dynamics</h2>
+<p>How can we distinguish biological change from differences in where a tissue was sampled? Spatial transcriptomics measures gene expression together with spatial organization, but observations across developmental stages or experimental conditions often come from different specimens and tissue sections. I develop methods that combine expression, geometry, and cell-type information to reconstruct tissue dynamics. My work includes interpretable latent models for spatiotemporal reconstruction and a distributional framework for comparing collections of tissue sections and examining how section selection affects downstream conclusions.
 </p>
-<h3>References</h3>
+<h2>Geometry and dynamics of biological shapes</h2>
+<p>How can we compare heterogeneous shapes and describe their variation and evolution? I develop geometric and statistical representations that make biological shapes amenable to comparison, hypothesis testing, and trajectory inference. My work includes transport-based methods for quantifying shape heterogeneity and methods for learning continuous morphological trajectories. Related projects address data-driven continuation of patterns and their bifurcations, as well as mechanistic simulation of molecular systems.
+</p>
+<h3>Selected work</h3>
 <ol>
-<li><p>W Zhao, DJ Sutherland, K Dao Duc. <br />
+<li><p>W Zhao, DJ Sutherland, and K Dao Duc.<br />
 <b>Fast and Interpretable Quantification of Biological Shape Heterogeneity via Stratified Wasserstein Kernel</b>
-<a href="https://www.biorxiv.org/content/10.1101/2025.11.05.686865v1" target=&ldquo;blank&rdquo;>(preprint)</a><a href="https://doi.org/10.1371/journal.pcbi.1014254" target=&ldquo;blank&rdquo;>(publication)</a><br />
-<i>PLOS Computational Biology (2026)</i>.
+<a href="https://www.biorxiv.org/content/10.1101/2025.11.05.686865v1" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.1371/journal.pcbi.1014254" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>PLOS Computational Biology (2026)</i>
 </p>
 </li>
-<li><p>S Yu, A Kushner, E Teasell, W Zhao, S Srebnik, and K Dao Duc. <br />
-<b>Advanced Coarse Grained Model for Fast Simulation of  Nascent Polypeptide Chain within the Ribosome</b> <a href="https://www.biorxiv.org/content/10.1101/2025.04.08.647858v1" target=&ldquo;blank&rdquo;>(preprint)</a> <a href="https://doi.org/10.1016/j.bpj.2025.10.044" target=&ldquo;blank&rdquo;>(publication)</a><br />
-<i>Biophysical Journal (2025)</i>. 
+<li><p>S Magana, W Zhao, and K Dao Duc.<br />
+<b>Learning Continuous Morphological Trajectories via Latent Principal Curves</b>
+<a href="https://www.biorxiv.org/content/10.64898/2026.03.16.712066v1" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://openreview.net/pdf?id=N58HtujNWy" target=&ldquo;blank&rdquo;>(OpenReview)</a><br />
+<i>Learning Meaningful Representations of Life (LMRL) Workshop at ICLR (2026)</i>
 </p>
 </li>
-<li><p>W Zhao, S Maffa, and B Sandstede. <br />
-<b>Data-driven Continuation of Patterns and their Bifurcations</b> <a href="poster_dynamicsdays.pdf" target=&ldquo;blank&rdquo;>(poster)</a> <a href="https://arxiv.org/abs/2503.05736" target=&ldquo;blank&rdquo;>(preprint)</a> <a href="https://doi.org/10.1137/24M165644X" target=&ldquo;blank&rdquo;>(publication)</a> <br />
-<i>SIAM Journal on Applied Dynamical Systems (2025)</i>. 
+<li><p>W Zhao, S Maffa, and B Sandstede.<br />
+<b>Data-driven Continuation of Patterns and their Bifurcations</b>
+<a href="https://arxiv.org/abs/2503.05736" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.1137/24M165644X" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>SIAM Journal on Applied Dynamical Systems (2025)</i>
+</p>
+</li>
+<li><p>S Yu, A Kushner, E Teasell, W Zhao, S Srebnik, and K Dao Duc.<br />
+<b>Advanced Coarse-grained Model for Fast Simulation of Nascent Polypeptide Chain Dynamics within the Ribosome</b>
+<a href="https://www.biorxiv.org/content/10.1101/2025.04.08.647858v1" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.1016/j.bpj.2025.10.044" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>Biophysical Journal (2026)</i>
 </p>
 </li>
 </ol>
 <h2>Modeling covariate-dependent probability distributions</h2>
-<p>Given observational data as pairs of outcome and covariates, a central problem is to estimate and/or simulate from the conditional densities for any arbitrary covariates. To enhance sampling efficiency, we proposed a two-step procedure to fully exploit the information, first pooling all data together through Wasserstein barycenter such that the outcomes are independent of their covariates. The framework has been generalized to account for confounding and missing values in covariates. Applications include meteorological time series, image processing, treatment effect estimation and beyond.
+<p>How can we estimate and simulate an entire probability distribution as conditions change? I develop transport-based methods that share information across covariate values by mapping conditional distributions to a common reference distribution. The maps are constructed so that the transformed outcomes are independent of the covariates; inverse maps then generate samples for a specified condition. My work studies the underlying barycenter problems and develops computational methods, including extensions to structured and unobserved covariates. I also develop adaptive kernel methods for conditional density estimation.
 </p>
-<h3>References</h3>
+<h3>Selected work</h3>
 <ol>
-<li><p>AD Lipnick, EG Tabak, G Trigila, Y Wang, X Ye, and W Zhao. <br />
-<b>The Monge optimal transport barycenter problem</b> <a href="https://arxiv.org/abs/2507.03669" target=&ldquo;blank&rdquo;>(preprint)</a><br />
+<li><p>AD Lipnick, EG Tabak, G Trigila, Y Wang, X Ye, and W Zhao.<br />
+<b>The Monge Optimal Transport Barycenter Problem</b>
+<a href="https://arxiv.org/abs/2507.03669" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.1111/insr.70075" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>International Statistical Review (2026)</i>
 </p>
 </li>
-<li><p>EG Tabak, G Trigila, and W Zhao. <br />
-<b>The Hierarchical Barycenter: Conditional Probability Simulation with Structured and Unobserved Covariates</b> <a href="https://arxiv.org/abs/2508.00206" target=&ldquo;blank&rdquo;>(preprint)</a> <br /> 
+<li><p>EG Tabak, G Trigila, and W Zhao.<br />
+<b>The Hierarchical Barycenter: Conditional Probability Simulation with Structured and Unobserved Covariates</b>
+<a href="https://arxiv.org/abs/2508.00206" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.1007/s10994-026-07186-9" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>Machine Learning (2026)</i>
 </p>
 </li>
-<li><p>EG Tabak, G Trigila, and W Zhao. <br />
-<b>The Conditional Barycenter Problem, its Data-Driven Formulation and its Solution through Normalizing Flows</b> <a href="https://math.nyu.edu/~tabak/publications/Tabak-Trigila-Zhao-CB.pdf" target=&ldquo;blank&rdquo;>(preprint)</a><a href="https://www.intlpress.com/site/pub/pages/journals/items/cms/content/vols/0022/0006/a008/" target=&ldquo;blank&rdquo;>(publication)</a> <br />
-<i>Communications in Mathematical Sciences (2024)</i>. 
+<li><p>W Zhao and EG Tabak.<br />
+<b>Adaptive Kernel Conditional Density Estimation</b>
+<a href="https://math.nyu.edu/~tabak/publications/KCDE_Paper.pdf" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.1093/imaiai/iaae037" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>Information and Inference: A Journal of the IMA (2025)</i>
 </p>
 </li>
-<li><p>EG Tabak, G Trigila, and W Zhao. <br /> 
-<b>Distributional Barycenter Problem through Data-Driven Flows</b> <a href="https://arxiv.org/abs/2104.14329" target=&ldquo;blank&rdquo;>(preprint)</a> <a href="https://www.sciencedirect.com/science/article/pii/S003132032200276X" target=&ldquo;blank&rdquo;>(publication)</a><br />
-<i>Pattern Recognition (2022)</i>. 
-</p>
-</li>
-<li><p>EG Tabak, G Trigila, and W Zhao. <br />
-<b>Conditional Density Estimation and Simulation through Optimal Transport</b> <a href="https://math.nyu.edu/~tabak/publications/Tabak_Trigila_Zhao.pdf" target=&ldquo;blank&rdquo;>(preprint)</a><a href="https://link.springer.com/article/10.1007/s10994-019-05866-3" target=&ldquo;blank&rdquo;>(publication)</a><br />
-<i>Machine Learning (2020)</i>. 
-</p>
-</li>
-<li><p>EG Tabak, G Trigila, and W Zhao. <br />
-<b>Data Driven Conditional Optimal Transport</b> <a href="poster_COT.pdf" target=&ldquo;blank&rdquo;>(poster)</a> <a href="https://math.nyu.edu/~tabak/publications/Tabak_Trigila_Zhao_COT.pdf" target=&ldquo;blank&rdquo;>(preprint)</a> <a href="https://link.springer.com/article/10.1007/s10994-021-06060-0" target=&ldquo;blank&rdquo;>(publication)</a><br />
-<i>33rd Conference on Neural Information Processing Systems (NeurIPS) OTML Workshop (2019)</i>. 
-(Extended version in <i>Machine Learning (2021)</i>) 
+<li><p>EG Tabak, G Trigila, and W Zhao.<br />
+<b>The Conditional Barycenter Problem, its Data-Driven Formulation and its Solution through Normalizing Flows</b>
+<a href="https://math.nyu.edu/~tabak/publications/Tabak-Trigila-Zhao-CB.pdf" target=&ldquo;blank&rdquo;>(preprint)</a>
+<a href="https://doi.org/10.4310/CMS.2024.v22.n6.a8" target=&ldquo;blank&rdquo;>(publication)</a><br />
+<i>Communications in Mathematical Sciences (2024)</i>
 </p>
 </li>
 </ol>
 <div id="footer">
 <div id="footer-text">
-Page generated 2026-07-21 09:28:06 EDT, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
+Page generated 2026-12-24 22:36:25 EST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
 </div>
 </div>
 </td>

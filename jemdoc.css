@@ -368,3 +368,29 @@ table.imgtable, table.imgtable td {
 	border: none;
 	text-align: left;
 }
+
+.pub-tag {
+  display: inline-block;
+  margin: 2px 4px 2px 0;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.75em;
+  font-weight: normal;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.tag-math {
+  background: #eaf0fa;
+  color: #355681;
+}
+
+.tag-ml {
+  background: #f0ebf8;
+  color: #69468c;
+}
+
+.tag-bio {
+  background: #e7f2ec;
+  color: #32664c;
+}
